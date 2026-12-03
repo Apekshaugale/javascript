@@ -6,6 +6,14 @@
 // 4. Create another regular function named sayHello that prints "Hello!".
 // 5. Pass sayHello to execute without parentheses.
 
+let execute=(callback)=>{
+    callback();
+}
+function sayHello(){
+    console.log('hello!');
+}
+execute(sayHello)
+
 // let execute=(callback)=>{
 //     callback();
 
@@ -23,6 +31,14 @@
 // 2. Inside it, call the callback.
 // 3. Create a regular function that prints "Hello, welcome!".
 // 4. Pass that function to greetUser.
+let greetuser=(callback)=>{
+    callback();
+}
+function regular(){
+    console.log(`Hello,welcome!`);   
+}
+greetuser(regular)
+
 
 // let greetUser=(callback)=>{
 //     callback();
@@ -231,6 +247,18 @@
 // Expected output:
 // Eligible to vote
 // Not eligible to vote
+let checkage=(age,callback)=>{
+    if(age>=18){
+        console.log("Eligible to vote");
+
+    }
+    esle{
+        console.log("Not eligible to vote");
+    }
+}
+checkage()
+
+
 // let checkAge=(age, callback)=>{
 //  if (age>18){
 //     c="Eligible to vote"

@@ -1,0 +1,4 @@
+
+// SINGLE PAGE APPLICATIONS (SPA):
+// A single-page application (SPA) is a web application or website that interacts with the user by dynamically rewriting the current page rather than loading entire new pages from the server. This approach allows for a more fluid and responsive user experience, as it reduces the amount of data that needs to be transferred and eliminates the need for full page reloads. SPAs often use AJAX and client-side routing to manage navigation and content updates.
+

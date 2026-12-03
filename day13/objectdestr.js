@@ -7,27 +7,36 @@
 //     age: 22,
 //     city: "Pune"
 // }
-
-
 // - What to do:
 //   1. Extract all three properties.
 //   2. Print their values.
 // - Expected output: Rahul 22 Pune
-// Task 12. Extract selected properties
+// let a= {
+//     name: "Rahul",
+//     age: 22,
+//     city: "Pune"
+// }
+// console.log(a["name"])
+// console.log(a.name)
+// console.log(a.age)
+// console.log(a.city)
 
-// - Object:
+
+// Task 12. Extract selected properties
+// let  Object=
 // {
 //     id: 101,
 //     name: "Laptop",
 //     price: 50000,
 //     brand: "Dell"
 // }
+// console.log(Object["name"]);
+// console.log(Object["price"]);
+// console.log(Object.name);
+// console.log(Object.price);
 
 
-// - What to do:
-//   1. Extract only name and price.
-//   2. Print both values.
-// - Expected output: Laptop 50000
+
 // Task 13. Use different variable names
 
 // - Object:
@@ -161,23 +170,29 @@
 //   2. Extract its name and age properties.
 //   3. Print both.
 // - Expected output: Rahul 22
-// Task 22. Object containing an array
 
-// - Object:
+// Task 22. Object containing an array
+// let Object=
 // {
 //     name: "Apeksha",
 //     skills: ["Python", "SQL", "JavaScript"]
 // }
+// console.log(Object.name);
+// // console.log(Object.skills);
+// let skills=["Python","SQL","JavaScript"]
+// let [a,b,c]=skills
+// console.log(a,b);
 
-
-// - What to do:
 //   1. Extract name and skills.
 //   2. Extract the first two skills into separate variables.
 //   3. Print all three values.
 // - Expected output: Apeksha Python SQL
+
+
+
 // Task 23. Nested object destructuring
 
-// - Object:
+// let Object=
 // {
 //     name: "Rahul",
 //     address: {
@@ -185,6 +200,9 @@
 //         state: "Maharashtra"
 //     }
 // }
+// console.log(Object.name);
+// console.log(Object.address.city);
+// console.log(Object.address.state);
 
 
 // - What to do:
@@ -192,10 +210,17 @@
 //   2. Extract city and state from the nested address object.
 //   3. Print all three values.
 // - Expected output: Rahul Pune Maharashtra
+
+
 // Task 24. Nested array destructuring
 
-// - Array:
-// [10, 20, [30, 40, 50]]
+// // - Array:
+// let a=[10, 20, [30, 40, 50]]
+// let [c,b,...res]=a
+// console.log(c);
+// console.log(b);
+// console.log(res);
+
 
 
 // - What to do:
@@ -203,6 +228,8 @@
 //   2. Extract 30, 40, and 50 from the nested array.
 //   3. Print all five values.
 // - Expected output: 10 20 30 40 50
+
+
 // Task 25. Object with an array and nested object
 
 // - Object:
@@ -234,6 +261,18 @@
 //   1. Swap the first and last elements using destructuring.
 //   2. Print the modified array.
 // - Expected output: [40, 20, 30, 10]
+// let arr = [10, 20, 30, 40];
+// [arr[0], arr[3]] = [arr[3], arr[0]];
+// console.log(arr);
+
+// let temp=arr[0]
+// arr.splice(0,1,arr[arr.length-1])
+// arr.splice(arr.length-1,1,temp)
+// console.log(arr);
+
+
+
+
 // Task 27. Extract first, middle and remaining elements
 // - Array: [10, 20, 30, 40, 50, 60, 70]
 // - What to do:
@@ -247,6 +286,7 @@
 // [40, 50, 60, 70]
 
 
+
 // Task 28. Destructure an array returned from a function
 // - What to do:
 //   1. Create a function named calculate().
@@ -254,6 +294,19 @@
 //   3. Extract all three results using array destructuring.
 //   4. Print them.
 // - Expected output: 30 10 200
+
+// let calculator=(array)=>{
+//     let arr=array
+//     let [a,b]=arr
+//     console.log(a+b);
+//     console.log((a-b));
+//     console.log(a*b);
+    
+
+// }
+// calculator([20,10])
+
+
 // Task 29. Destructure an object returned from a function
 // - What to do:
 //   1. Create a function named getEmployee().
@@ -279,36 +332,3 @@
 // Rahul 80
 // Priya 90
 
-
-
-// Quick revision: Syntax you need to remember
-// 1. Array destructuring
-// let [a, b, c] = arr;
-
-
-// 2. Skipping array elements
-// let [a, , c] = arr;
-
-
-// 3. Array rest
-// let [a, b, ...rest] = arr;
-
-
-// 4. Object destructuring
-// let {name, age} = student;
-
-
-// 5. Rename object properties
-// let {name: myName} = student;
-
-
-// 6. Default values
-// let {city = "Pune"} = student;
-
-
-// 7. Object rest
-// let {name, ...rest} = student;
-
-
-// 8. Nested destructuring
-// let {address: {city}} = student;
